@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12" height="10" viewBox="2 2 12 10">
+<title>sextile</title>
+<desc>Source-faithful raster-outline vector extraction from supplied Skyview reference. No font or embedded image.</desc>
+<path fill="#000000" fill-opacity="0.03529412" d="M10 2h1v1H10zM11 4h1v1H11zM6 7h1v1H6zM7 9h1v1H7z"/>
+<path fill="#000000" fill-opacity="0.06666667" d="M7 4h1v1H7zM10 5h1v1H10zM11 9h1v1H11z"/>
+<path fill="#000000" fill-opacity="0.10196078" d="M4 3h1v1H4zM8 8h1v1H8zM6 10h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.14117647" d="M6 3h1v1H6zM10 8h1v1H10zM4 11h2v1H4z"/>
+<path fill="#000000" fill-opacity="0.17647059" d="M4 10h1v1H4z"/>
+<path fill="#000000" fill-opacity="0.21568627" d="M4 2h2v1H4zM5 4h1v1H5zM9 9h1v1H9z"/>
+<path fill="#000000" fill-opacity="0.23921569" d="M8 5h1v1H8z"/>
+<path fill="#000000" fill-opacity="0.25882353" d="M9 7h1v1H9z"/>
+<path fill="#000000" fill-opacity="0.30196078" d="M5 9h1v1H5zM11 11h1v1H11z"/>
+<path fill="#000000" fill-opacity="0.34509804" d="M9 4h1v1H9zM6 5h1v1H6zM10 10h1v1H10z"/>
+<path fill="#000000" fill-opacity="0.39215686" d="M11 3h1v1H11z"/>
+<path fill="#000000" fill-opacity="0.44313725" d="M11 2h1v1H11zM7 8h1v1H7z"/>
+<path fill="#000000" fill-opacity="0.49803922" d="M10 3h1v1H10zM6 8h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.55686275" d="M10 4h1v1H10zM7 5h1v1H7zM6 9h1v1H6zM11 10h1v1H11z"/>
+<path fill="#000000" fill-opacity="0.63529412" d="M7 7h1v1H7z"/>
+<path fill="#000000" fill-opacity="0.70196078" d="M8 7h1v1H8z"/>
+<path fill="#000000" fill-opacity="0.70588235" d="M5 3h1v1H5zM6 4h1v1H6zM9 5h1v1H9zM9 8h1v1H9zM10 9h1v1H10zM5 10h1v1H5z"/>
+<path fill="#000000" fill-opacity="0.80000000" d="M2 6h12v1H2z"/>
+</svg>

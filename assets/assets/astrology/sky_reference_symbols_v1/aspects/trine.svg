@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15" height="12" viewBox="2 2 15 12">
+<title>trine</title>
+<desc>Source-faithful raster-outline vector extraction from supplied Skyview reference. No font or embedded image.</desc>
+<path fill="#000000" fill-opacity="0.03529412" d="M10 5h1v1H10zM8 6h1v1H8zM13 6h1v1H13zM5 7h1v1H5zM6 9h1v1H6zM3 10h1v1H3zM2 13h1v1H2z"/>
+<path fill="#000000" fill-opacity="0.07058824" d="M11 3h1v1H11zM7 4h1v1H7zM12 8h1v1H12zM16 11h1v1H16z"/>
+<path fill="#000000" fill-opacity="0.10980392" d="M9 4h1v1H9zM14 11h1v1H14zM2 12h1v1H2z"/>
+<path fill="#000000" fill-opacity="0.14901961" d="M7 7h1v1H7zM14 8h1v1H14z"/>
+<path fill="#000000" fill-opacity="0.18823529" d="M12 5h1v1H12zM11 6h1v1H11zM4 9h1v1H4zM5 10h1v1H5zM16 13h1v1H16z"/>
+<path fill="#000000" fill-opacity="0.23137255" d="M10 2h1v1H10zM6 6h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.27450980" d="M13 9h1v1H13z"/>
+<path fill="#000000" fill-opacity="0.32156863" d="M8 3h1v1H8zM15 10h1v1H15zM5 12h10v1H5zM3 13h13v1H3z"/>
+<path fill="#000000" fill-opacity="0.36862745" d="M8 5h1v1H8zM13 7h1v1H13zM3 11h1v1H3z"/>
+<path fill="#000000" fill-opacity="0.42352941" d="M10 4h1v1H10zM4 12h1v1H4z"/>
+<path fill="#000000" fill-opacity="0.47843137" d="M11 4h1v1H11zM5 8h2v1H5zM16 12h1v1H16z"/>
+<path fill="#000000" fill-opacity="0.54117647" d="M7 5h1v1H7zM12 7h1v1H12zM4 11h1v1H4z"/>
+<path fill="#000000" fill-opacity="0.60784314" d="M9 2h1v1H9zM14 9h1v1H14zM14 10h1v1H14zM15 12h1v1H15z"/>
+<path fill="#000000" fill-opacity="0.69019608" d="M9 3h1v1H9zM7 6h1v1H7zM4 10h1v1H4z"/>
+<path fill="#000000" fill-opacity="0.79215686" d="M10 3h1v1H10zM8 4h1v1H8zM11 5h1v1H11zM12 6h1v1H12zM6 7h1v1H6zM13 8h1v1H13zM5 9h1v1H5z"/>
+<path fill="#000000" fill-opacity="1.00000000" d="M15 11h1v1H15zM3 12h1v1H3z"/>
+</svg>

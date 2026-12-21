@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="7" height="10" viewBox="2 2 7 10">
+<title>retrograde</title>
+<desc>Source-faithful raster-outline vector extraction from supplied Skyview reference. No font or embedded image.</desc>
+<path fill="#000000" fill-opacity="0.03529412" d="M7 7h1v1H7zM5 9h1v1H5zM2 11h1v1H2z"/>
+<path fill="#000000" fill-opacity="0.07058824" d="M6 10h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.10980392" d="M7 2h1v1H7zM8 5h1v1H8zM8 10h1v1H8z"/>
+<path fill="#000000" fill-opacity="0.14901961" d="M8 4h1v1H8zM3 6h1v1H3z"/>
+<path fill="#000000" fill-opacity="0.21176471" d="M4 6h2v1H4z"/>
+<path fill="#000000" fill-opacity="0.27450980" d="M6 3h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.36862745" d="M7 9h1v1H7z"/>
+<path fill="#000000" fill-opacity="0.42352941" d="M5 8h1v1H5z"/>
+<path fill="#000000" fill-opacity="0.44313725" d="M6 7h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.47843137" d="M6 6h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.54117647" d="M3 7h1v1H3zM6 8h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.60784314" d="M7 4h1v1H7zM7 6h1v1H7zM6 9h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.69019608" d="M6 2h1v1H6zM7 5h1v1H7z"/>
+<path fill="#000000" fill-opacity="0.70980392" d="M4 7h1v1H4z"/>
+<path fill="#000000" fill-opacity="0.79215686" d="M7 3h1v1H7zM2 10h1v1H2zM7 10h1v1H7z"/>
+<path fill="#000000" fill-opacity="0.90588235" d="M5 7h1v1H5z"/>
+<path fill="#000000" fill-opacity="1.00000000" d="M2 2h4v1H2zM2 3h1v1H2zM2 4h1v1H2zM2 5h1v1H2zM2 6h1v1H2zM2 7h1v1H2zM2 8h1v1H2zM2 9h1v1H2z"/>
+</svg>

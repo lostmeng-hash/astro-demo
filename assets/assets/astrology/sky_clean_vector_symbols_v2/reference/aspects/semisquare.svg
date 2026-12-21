@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="9 9 47 44">
+<title>Semisquare</title>
+<desc>Clean geometric vector reconstruction of the supplied Skyview reference symbol. No raster, font or pixel tracing.</desc>
+<g fill="none" stroke="#CF3535" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="round">
+<path d="M50 12L12 50H54"/>
+</g>
+</svg>

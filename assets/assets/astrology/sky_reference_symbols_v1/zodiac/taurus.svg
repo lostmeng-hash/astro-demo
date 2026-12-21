@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="17" viewBox="2 2 14 17">
+<title>taurus</title>
+<desc>Source-faithful raster-outline vector extraction from supplied Skyview reference. No font or embedded image.</desc>
+<path fill="#000000" fill-opacity="0.03529412" d="M14 4h1v1H14zM9 5h1v1H9zM8 6h1v1H8zM12 8h1v1H12zM8 10h1v1H8zM11 10h1v1H11zM5 11h1v1H5zM7 12h1v1H7z"/>
+<path fill="#000000" fill-opacity="0.06666667" d="M5 9h2v1H5zM13 9h1v1H13zM9 16h2v1H9z"/>
+<path fill="#000000" fill-opacity="0.10196078" d="M3 2h1v1H3zM15 2h1v1H15zM11 6h1v1H11zM5 7h1v1H5zM3 8h1v1H3zM12 11h1v1H12zM5 15h1v1H5zM9 18h1v1H9z"/>
+<path fill="#000000" fill-opacity="0.14117647" d="M10 7h1v1H10zM2 9h1v1H2zM5 12h1v1H5zM12 15h1v1H12zM10 18h1v1H10z"/>
+<path fill="#000000" fill-opacity="0.17647059" d="M3 3h1v1H3zM15 3h1v1H15zM12 5h1v1H12zM14 11h1v1H14zM14 15h1v1H14z"/>
+<path fill="#000000" fill-opacity="0.21568627" d="M10 9h1v1H10zM7 11h1v1H7zM7 15h1v1H7zM6 16h1v1H6zM7 17h1v1H7z"/>
+<path fill="#000000" fill-opacity="0.25882353" d="M6 7h1v1H6z"/>
+<path fill="#000000" fill-opacity="0.30196078" d="M4 2h11v1H4zM7 7h1v1H7zM8 9h1v1H8zM2 10h1v1H2zM14 12h1v1H14zM5 13h1v1H5zM5 14h1v1H5zM14 14h1v1H14zM11 16h1v1H11zM12 17h1v1H12z"/>
+<path fill="#000000" fill-opacity="0.34509804" d="M13 4h1v1H13zM11 8h1v1H11zM3 10h1v1H3zM8 16h1v1H8z"/>
+<path fill="#000000" fill-opacity="0.39215686" d="M11 4h1v1H11zM6 10h1v1H6zM13 13h1v1H13z"/>
+<path fill="#000000" fill-opacity="0.44313725" d="M8 7h1v1H8zM13 16h1v1H13z"/>
+<path fill="#000000" fill-opacity="0.49803922" d="M4 3h8v1H4zM13 12h1v1H13zM14 13h1v1H14z"/>
+<path fill="#000000" fill-opacity="0.55686275" d="M10 5h1v1H10zM9 6h1v1H9zM4 8h1v1H4zM4 9h1v1H4zM12 10h2v1H12zM6 13h1v1H6zM13 14h1v1H13z"/>
+<path fill="#000000" fill-opacity="0.62745098" d="M6 8h1v1H6zM12 9h1v1H12zM7 10h1v1H7zM6 14h1v1H6zM8 17h1v1H8z"/>
+<path fill="#000000" fill-opacity="0.70588235" d="M11 5h1v1H11zM10 6h1v1H10zM7 8h1v1H7zM3 9h1v1H3zM7 9h1v1H7zM11 9h1v1H11zM6 11h1v1H6zM12 16h1v1H12zM11 17h1v1H11z"/>
+<path fill="#000000" fill-opacity="0.80000000" d="M12 3h3v1H12zM12 4h1v1H12zM9 7h1v1H9zM5 8h1v1H5zM8 8h3v1H8zM13 11h1v1H13zM6 12h1v1H6zM6 15h1v1H6zM13 15h1v1H13zM7 16h1v1H7zM9 17h2v1H9z"/>
+</svg>

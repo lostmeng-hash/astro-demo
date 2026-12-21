@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="8 6 41 52">
+<title>Sesquiquadrate</title>
+<desc>Clean geometric vector reconstruction of the supplied Skyview reference symbol. No raster, font or pixel tracing.</desc>
+<g fill="none" stroke="#CC0000" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="round">
+<rect x="11" y="9" width="32" height="32"/><path d="M27 25V55H47"/>
+</g>
+</svg>

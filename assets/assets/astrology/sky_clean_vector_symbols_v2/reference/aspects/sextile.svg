@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="6 9 52 46">
+<title>Sextile</title>
+<desc>Clean geometric vector reconstruction of the supplied Skyview reference symbol. No raster, font or pixel tracing.</desc>
+<g fill="none" stroke="#33CC33" stroke-width="2.8" stroke-linecap="butt" stroke-linejoin="round">
+<path d="M8 32H56M18 12L46 52M46 12L18 52"/>
+</g>
+</svg>
